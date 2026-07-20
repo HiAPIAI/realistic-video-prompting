@@ -1,0 +1,32 @@
+{
+  "name": "realistic-video-prompting",
+  "version": "1.2.0",
+  "description": "Model-agnostic realistic video prompt review and verified executor handoff for AI agents",
+  "type": "module",
+  "private": true,
+  "homepage": "https://github.com/HiAPIAI/realistic-video-prompting#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HiAPIAI/realistic-video-prompting.git"
+  },
+  "bin": {
+    "realistic-video-prompting": "./scripts/install.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "ai-video",
+    "prompt",
+    "realistic-video",
+    "model-agnostic",
+    "video-model",
+    "seedance",
+    "hiapi",
+    "agent-skill"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "modern-phone-vertical",
+    "input": "当代手机竖屏随拍，朋友记录下班路上",
+    "targetModel": "Kling",
+    "expectedMode": "prompt-only",
+    "expectedRoute": ["realistic-video-prompting"],
+    "samplePrompt": "Material source: 2020s phone footage casually recorded by a friend while walking home.\nCharacter: A commuter in a gray cotton jacket and black trousers, with real skin texture; identity, clothing, hair, and appearance remain consistent.\nLocation: A residential lane at dusk with parked bicycles, utility poles, damp pavement, and moving tree shadows. No shops or advertising.\nVisual Style: Unscripted daily behavior, natural body language, ordinary environmental detail.\nCamera Style: Smartphone vertical recording with handheld shake, focus hunting, exposure shifts, rolling shutter, and off-center framing. No tripod stability. No professional lighting. No commercial color grade.\nTimeline:\n00:00–00:03 The friend raises the phone late as the commuter turns the corner and wind lifts the jacket hem.\n00:03–00:05 The commuter glances back while focus briefly moves to a bicycle; the phone lowers toward the pavement.\nAudio: On-location footsteps, wind, bicycle chain, and distant traffic. No music. No designed effects. No narration.\nGoal: Capture an ordinary moment that feels accidentally preserved on a friend's phone."
+  },
+  {
+    "id": "consumer-dv-2000s",
+    "input": "2000 年代消费级 DV 家庭录像",
+    "targetModel": "Veo",
+    "expectedMode": "prompt-only",
+    "expectedRoute": ["realistic-video-prompting"],
+    "samplePrompt": "素材身份：2004 年，家人用消费级 DV 摄像机拍下的周末家庭录像。\n主要角色：穿水洗牛仔外套和白色棉衫的年轻女生，真实皮肤纹理；全片身份、服装、发型和外貌一致。\n地点：下午的老社区小巷，有晾衣绳、旧自行车、水泥墙和移动树影。没有商店和广告。\n视觉风格：无剧本日常、自然肢体语言、家庭素材质感。\n摄像风格：DV 手持抖动、数字压缩伪影、对焦搜索、曝光波动、运动模糊和生硬变焦。没有稳定。没有电影化运镜。没有现代色彩分级。\n时间轴：\n00:00–00:03 她走过晾衣绳，风吹动衣角，拍摄者稍晚才跟上。\n00:03–00:05 她低头看猫，对焦短暂落到墙面，随后镜头垂下拍到鞋尖并切黑。\n音频：现场脚步、布料摩擦、猫叫和远处摩托声。没有音乐。没有音效设计。没有旁白。\n目标：捕捉家人 DV 里偶然留下的一段普通周末。"
+  },
+  {
+    "id": "vhs-family-tape",
+    "input": "90 年代 VHS 家庭录像",
+    "targetModel": "Runway",
+    "expectedMode": "prompt-only",
+    "expectedRoute": ["realistic-video-prompting"],
+    "samplePrompt": "素材身份：1993 年，父亲用 VHS 家用摄像机记录的生日后院录像。\n主要角色：穿红色针织衫和宽松卡其裤的男孩，脸上有真实皮肤纹理；全片身份、服装、发型和外貌一致。\n地点：傍晚后院，有折叠椅、纸盘、草坪、水管和摇动的树枝。没有现代手机和电子广告。\n视觉风格：家庭磁带、即兴行为、低保真生活记录。\n摄像风格：VHS 扫描线、磁带噪点、色彩溢出、低分辨率、白平衡偏移和顿挫变焦。没有数字锐利感。没有稳定。没有高动态范围。\n时间轴：\n00:00–00:03 男孩端着蛋糕走出门，画面边缘短暂撕裂，树叶被风吹动。\n00:03–00:05 他听见场外家人喊声后转头，镜头变焦推过又拉回，随后突然切黑。\n音频：现场笑声、纸盘摩擦、树叶和磁带底噪。没有音乐。没有音效设计。没有旁白。\n目标：捕捉一盘多年后从柜子里翻出的家庭磁带。"
+  },
+  {
+    "id": "super-8-memory",
+    "input": "Super 8 无声家庭记忆",
+    "targetModel": "Sora",
+    "expectedMode": "prompt-only",
+    "expectedRoute": ["realistic-video-prompting"],
+    "samplePrompt": "Material source: A 1970s family memory filmed by an aunt on a Super 8 camera during a picnic.\nCharacter: A child in a mustard wool cardigan and brown shorts, with consistent identity, clothing, hair, and appearance.\nLocation: A dry summer field with a plaid blanket, enamel cups, tall grass, and drifting cloud shadows. No modern objects or advertising.\nVisual Style: Brief family fragments, visible material age, spontaneous gestures.\nCamera Style: Super 8 film grain, warm color shift, vignette, dust, scratches, exposure errors, and 18fps stutter. No synchronized dialogue. No smooth camera movement. No digital sharpness.\nTimeline:\n00:00–00:03 The child runs past the blanket as the framing falls behind and grass bends in the wind.\n00:03–00:05 The child waves while a scratch crosses the frame; the short reel ends in a hard cut to black.\nAudio: Silent original film presentation. No music. No designed effects. No narration.\nGoal: Preserve a fragile family fragment that feels projected from an old reel."
+  },
+  {
+    "id": "gopro-first-person",
+    "input": "GoPro 第一人称骑行",
+    "targetModel": "Wan",
+    "expectedMode": "prompt-only",
+    "expectedRoute": ["realistic-video-prompting"],
+    "samplePrompt": "Material source: 2020s GoPro footage recorded from a cyclist's chest mount during a wet trail ride.\nCharacter: The rider's black gloves, blue rain shell sleeves, and mud-spattered handlebars remain consistent.\nLocation: A forest trail after rain with puddles, roots, ferns, droplets, and moving branches. No spectators or advertising.\nVisual Style: Immediate first-person effort, real weather response, uncontrolled terrain detail.\nCamera Style: GoPro ultra-wide distortion, lens droplets, abrupt head turns, electronic stabilization wobble, vibration, flare, and edge stretching. No third-person tracking. No staged composition. No artificial slow motion.\nTimeline:\n00:00–00:03 The handlebars drop into a puddle as a droplet spreads across the lens and the frame jolts.\n00:03–00:05 The rider turns around a root while exposure dips under trees; the camera points down as the rider stops.\nAudio: Wind buffeting, tire spray, chain noise, breathing, and wet leaves. No music. No designed effects. No narration.\nGoal: Capture a rough ride as unpolished action-camera evidence."
+  },
+  {
+    "id": "cctv-observation",
+    "input": "固定监控录像感",
+    "targetModel": "Hailuo",
+    "expectedMode": "prompt-only",
+    "expectedRoute": ["realistic-video-prompting"],
+    "samplePrompt": "素材身份：2020 年代，便利店后门上方固定 CCTV 自动记录的夜间片段。\n主要角色：穿深色连帽衫和白色运动鞋的路人，全片身份、服装、发型和外貌一致。\n地点：后巷有垃圾桶、消防梯、潮湿地面、门灯和跳动时间戳。没有广告和人群。\n视觉风格：客观记录、低清晰度、非表演行为。\n摄像风格：监控高位俯视、低帧率、压缩伪影、低饱和、暗部噪点和固定构图。没有摄影师。没有变焦跟随。没有声音。\n时间轴：\n00:00–00:03 路人进入画面边缘，门灯闪烁一次，动作呈低帧率顿挫。\n00:03–00:05 路人弯腰捡起物品后走出画面，镜头继续停留在空巷。\n音频：无声监控原始素材。没有音乐。没有音效设计。没有旁白。\n目标：捕捉一段无人主动拍摄的客观监控记录。"
+  },
+  {
+    "id": "professional-documentary",
+    "input": "专业纪录片观察",
+    "targetModel": "Veo",
+    "renderer": "external",
+    "expectedMode": "review-and-render",
+    "expectedRoute": ["realistic-video-prompting", "matching-video-model-skill-or-api"],
+    "samplePrompt": "Material source: 2020s documentary footage recorded by a small crew observing a baker before dawn.\nCharacter: A middle-aged baker in a flour-dusted navy apron and rolled cotton sleeves, with consistent identity, clothing, hair, and appearance.\nLocation: A working bakery with steel trays, dough tubs, a wall clock, condensation, and changing oven light. No staged product display or advertising.\nVisual Style: Patient observation, natural labor rhythm, restrained detail, real skin and fabric texture.\nCamera Style: Handheld documentary camera with subtle operator sway, focus arriving late, exposure breathing, shallow depth variation, shoulder fatigue drift, and imperfect reframing. No staged performance. No interview lighting. No dramatic camera move.\nTimeline:\n00:00–00:03 The baker lifts dough as steam crosses the frame and focus arrives a beat late.\n00:03–00:05 A tray clangs off-screen; the baker glances over while the operator reframes, then the baker walks out of frame.\nAudio: Synchronous room tone, tray clang, ventilation, cloth, and footsteps. No music. No designed effects. No narration.\nGoal: Observe skilled work without turning it into a commercial."
+  },
+  {
+    "id": "optimized-direct-render",
+    "input": "优化现有真实手机 prompt 后直接出片",
+    "targetModel": "Seedance 2.0",
+    "renderer": "seedance-2.0",
+    "expectedMode": "direct-render",
+    "expectedRoute": ["realistic-video-prompting", "hiapi-seedance-2-0-video"],
+    "samplePrompt": "Material source: 2020s smartphone footage directly requested for generation, recorded by a sibling during a quiet breakfast.\nCharacter: A young man in a faded green T-shirt holding a ceramic mug, with real skin texture and consistent identity, clothing, hair, and appearance.\nLocation: A small kitchen with a fogged window, dish rack, kettle steam, striped towel, and shifting morning light. No cafe branding or advertising.\nVisual Style: Unscripted family routine, ordinary gestures, physically observable morning detail.\nCamera Style: Handheld phone with slight tilt, exposure shift, focus hunting, rolling shutter, sharpening, and finger occlusion at the edge. No tripod stability. No professional lighting. No commercial color grade.\nTimeline:\n00:00–00:03 He pours water as steam crosses his face and autofocus moves to the window.\n00:03–00:05 He laughs at someone off-camera while the phone dips and the recording cuts to black.\nAudio: Kettle, water pour, ceramic contact, room tone, and a short laugh. No music. No designed effects. No narration.\nGoal: Generate a breakfast moment that feels like a sibling's unplanned phone clip."
+  }
+]

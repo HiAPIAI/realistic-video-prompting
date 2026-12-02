@@ -37,10 +37,11 @@ Supported pass-through flags:
 - repeatable `--reference-video-url` plus one `--reference-video-duration` per video
 - repeatable `--reference-audio-url` plus one `--reference-audio-duration` per audio clip
 - `--generate-audio`, `--no-audio`
-- `--seed`
 - `--output-dir`
 - `--timeout-minutes`
 - `--no-save`, `--no-wait`
 - `--storage temp|persistent`
+
+`--seed` is not passed through: the live `seedance-2.0` schema has no `seed` field, so the workflow stops with a clear message if `--seed` is given.
 
 First/last-frame mode and multimodal reference mode are mutually exclusive. The handoff imports the installed Seedance skill's current payload validator before spawning its CLI, so the executor remains the single source of truth.

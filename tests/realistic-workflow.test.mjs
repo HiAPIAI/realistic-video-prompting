@@ -231,3 +231,8 @@ test("all eight fixed workflow evals pass preflight and preserve explicit routin
     }
   }
 });
+
+test("refuses to forward --seed because the live seedance-2.0 schema has no seed", () => {
+  const options = parseArgs(["--prompt", COMPLETE_PROMPT, "--mode", "direct-render", "--renderer", "seedance-2.0", "--seed", "7"]);
+  assert.throws(() => toSeedanceArgs(options), /does not accept a seed/);
+});

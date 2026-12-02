@@ -2,7 +2,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
-export const WORKFLOW_VERSION = "1.2.0";
+export const WORKFLOW_VERSION = "1.2.1";
 export const MODES = new Set(["prompt-only", "review-and-render", "direct-render"]);
 export const RENDERERS = new Set(["none", "external", "seedance-2.0"]);
 export const SUPPORTED_RESOLUTIONS = new Set(["480p", "720p", "1080p", "4k"]);
@@ -313,6 +313,9 @@ export function findSeedanceSkillDir({
 }
 
 export function toSeedanceArgs(options) {
+  if (options.seed !== undefined && options.seed !== null && options.seed !== "") {
+    throw new Error("seedance-2.0 on HiAPI does not accept a seed (the API rejects input.seed). Remove --seed and run again.");
+  }
   const args = ["--prompt", String(options.prompt).trim()];
   const single = [
     ["seconds", "--seconds"],
@@ -321,7 +324,6 @@ export function toSeedanceArgs(options) {
     ["timeoutMinutes", "--timeout-minutes"],
     ["outputDir", "--output-dir"],
     ["storage", "--storage"],
-    ["seed", "--seed"],
     ["firstFrameUrl", "--first-frame-url"],
     ["lastFrameUrl", "--last-frame-url"],
   ];

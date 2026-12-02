@@ -4,7 +4,7 @@ description: Design and review model-agnostic video prompts that should resemble
 metadata:
   author: HiAPIAI
   license: MIT
-  version: 1.2.0
+  version: 1.2.1
   short-description: Preflight realistic capture prompts
 ---
 
